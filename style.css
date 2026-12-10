@@ -96,3 +96,4 @@ body.center { min-height: 100vh; display: grid; place-items: center; padding: 20
 .bizcard .where { margin: 2px 0 18px; }
 .bizcard p { margin: 6px 0; }
 .bizcard .plate-rule { margin: 22px auto 0; max-width: 200px; }
+.build{margin:24px auto 12px;font:400 11px/1.4 "Inter",system-ui,sans-serif;color:#6d685f;letter-spacing:.04em;text-align:center}
